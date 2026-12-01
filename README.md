@@ -1,6 +1,6 @@
 # test
 
-A small space to experiment: a clean page with animated “testing” text and a choice of light or dark mode.
+A small browser-based experiment featuring animated “testing” text and a light/dark theme switch that remembers your choice.
 
 ## Features
 
