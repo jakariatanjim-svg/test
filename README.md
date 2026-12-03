@@ -21,5 +21,3 @@ Only your light/dark theme preference is saved in your browser. The page makes n
 ## Credits and license
 
 Interface inspired by Material 3. No third-party fonts or animation libraries are loaded. No license file is currently provided in this repository.
-
-testing
