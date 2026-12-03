@@ -12,7 +12,11 @@ A small browser-based experiment featuring animated “testing” text and a lig
 
 ## Requirements
 
-Use a current version of Chrome, Edge, Firefox or Safari, with JavaScript enabled. An internet connection is needed to open the live site.
+Use a current version of Chrome, Edge, Firefox or Safari, with JavaScript enabled.
+
+## Hosting
+
+This project is not hosted anywhere — you host it yourself. To put it online, deploy it manually to Cloudflare Pages. To run it locally, download the ZIP, extract it and open the HTML file.
 
 ## Privacy
 
